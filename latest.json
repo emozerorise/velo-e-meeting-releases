@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0-beta.5",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/emozerorise/velo-e-meeting-releases/releases/download/v1.0.0-beta.5/Velo_E-Meeting_1.0.0-beta.5_arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHN1S2xDbm45QkNSa2kyV3RjSHMrUDF0M29RZUZha3hEd3JJUnhOM25WbXJ2bkV0bDlBb0RCU3dscnVmeWhBdGl5VUZhMWwxQUcyUml6R3htNG1hWmJEd0p6ekZVV0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MjIwCWZpbGU6VmVsb19FLU1lZXRpbmdfMS4wLjAtYmV0YS41X2FybTY0LmFwcC50YXIuZ3oKeTZTUzdLZENOQUs2SzU2WDhyZE9TWUUxV1lpeWNRYUp5L05ZcE5LSThhQ0M3aW9TOUVzZkVWTTlpUXVHKzFyamZqRmhYNkxabExZbXBQb0thYkRxQlE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/emozerorise/velo-e-meeting-releases/releases/download/v1.0.0-beta.5/Velo_E-Meeting_1.0.0-beta.5_x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHN1S2xDbm45QklTTXFqSW55VGk4THNsWUJxSFlrNWxnemo0TjBoRWJTcW0wUWNhOXVadk1CU1dkZmZGWXVNNU9GSXJwS3ZPS0owQSsvMGw5WG9GTW9PTm1wdGJjQ2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MjIzCWZpbGU6VmVsb19FLU1lZXRpbmdfMS4wLjAtYmV0YS41X3g4Nl82NC5hcHAudGFyLmd6CnYwQkRWdUN2djhCaEdJUDdKL1FxU1RNbVJYVGYyTXgzUWhIRkJXdnNxdUd4bWZXMDk2SVVna3lydG9BQ3gyRnFZVDdHYWhBSnRQVnlSeU5NUXM3dEFnPT0K"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/emozerorise/velo-e-meeting-releases/releases/download/v1.0.0-beta.5/Velo_E-Meeting_1.0.0-beta.5_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdHN1S2xDbm45Qkg4ZmxaZWo0NW13S1kyNXVxR3ZSandtbFpSSkZXWmdMWUZjQ3hZWUd4UGpHVHpSc0w3OU1XaFhWR3ZWdXBvdGFUS2FnS3N2QWp3ZjRRamREVzcyQkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MjI0CWZpbGU6VmVsb19FLU1lZXRpbmdfMS4wLjAtYmV0YS41X3g2NC1zZXR1cC5leGUKS3A5aVl1em1FNUNNUXozbzRIN0habzFScW1RS0N3TUwrZ2hrVVdvTklSZ1NDY2xwcUx5ckFBc3NHSjZoN2RXYlFCN2xPRkVrTnMwSStjemtveXd0Q0E9PQo="
+    }
+  },
+  "notes": "## Velo E-Meeting Beta 5\nดาวน์โหลดและตรวจสอบอัปเดตได้โดยไม่ต้องมีบัญชี GitHub ตรวจลายเซ็นก่อนติดตั้งอัปเดต รองรับ Windows x64, macOS Intel และ Apple Silicon\n"
+}
